@@ -155,7 +155,9 @@ SecureScan/
 ## 👨‍💻 Author
 
 **Sakshang Singh**  
-Semester Project — Privacy & Data Protection Tool
+**Man Pratap Singh**
+**Aditya Verma**
+Privacy & Data Protection Tool
 
 ---
 
