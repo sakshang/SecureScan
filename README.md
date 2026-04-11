@@ -155,8 +155,11 @@ SecureScan/
 ## 👨‍💻 Author
 
 **Sakshang Singh**  
+
 **Man Pratap Singh**
+
 **Aditya Verma**
+
 Privacy & Data Protection Tool
 
 ---
