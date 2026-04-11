@@ -1,21 +1,20 @@
 # 🛡️ SecureScan
 
-**SecureScan** is a privacy protection tool that automatically detects and redacts sensitive information — like Aadhaar numbers and PAN card numbers — from uploaded ID card images. It also includes a manual redaction mode for any other sensitive area on any document.
+SecureScan is an application that automatically detects and redacts personal identifiers, such as Aadhaar and PAN card numbers, from pictures of identification cards. This software also provides a feature to manually redact any sensitive areas from other documents.
 
-All processing happens **locally on your machine**. No data is uploaded to any server.
+All of this is done **using local computation only**, without uploading any data to the servers.
 
 ---
 
 ## 📸 Features
 
-- 🔍 **Auto-detection** of Aadhaar (12-digit) and PAN (AAAAA9999A format) numbers using OCR
-- 🔁 **Triple-pass OCR** — runs Tesseract in 3 different modes to catch numbers in all areas of the card (header, body, footer strip)
-- 🎛️ **Manual Redact Mode** — use sliders to position and apply redaction boxes over any area the AI missed, or over any other document type
-- 🖼️ **Before/After Comparison Slider** — drag to compare original vs redacted side by side
-- 📊 **Detection stats** — shows how many Aadhaar and PAN patterns were found
-- ⬇️ **Download** the redacted image as a PNG
-- 🔒 **100% local** — nothing leaves your computer
-
+- 🔍 **Auto-detection** of Aadhaar number (12 digits) and PAN number (AA-AAA-9999-A pattern) through OCR process
+- 🔁 **3-Step OCR Process** – uses Tesseract OCR engine three times in different modes for detecting Aadhaar/PAN numbers from different parts of the card i.e. Header section, Body, Footer Section
+- 🎛️ **Manual Mode Redact** – slide the cursor around to apply redacting boxes on any part which was not detected by the AI algorithm
+- 🖼️ **Compare Before & After slider** – allows comparison between original and redacted images
+- 📊 **Pattern detection stats** – displays detection statistics for Aadhaar/PAN numbers detected
+- ⬇️ **Redact and download** – download redacted image as PNG file
+- 🔒 **Completely Local** – 100% processing done locally
 ---
 
 ## 🛠️ Tech Stack
@@ -146,33 +145,33 @@ SecureScan/
 
 ## ⚠️ Limitations
 
-- **Auto-detection is limited to Aadhaar and PAN numbers only** — other document types (Passport, Driving Licence, Voter ID, etc.) are not automatically detected and must be redacted manually using the Manual Redact tab
-- Auto-detection accuracy depends on **image quality** — blurry or low-resolution scans may not be detected correctly
-- Tesseract works best on **clear, high-contrast** images
-- The Tesseract path in `secure_scan.py` is hardcoded for Windows — update it if you're on Mac/Linux (just use `tesseract` as the command)
+- **Auto-detection applies to Aadhaar and PAN numbers only** – all other documents like passport, driving license, voter card, etc. need to be detected and redacted manually using the Manual Redact tab
+- Accuracy of auto-detection largely depends on the quality of the image – poor-quality or blurred images may not be detected accurately
+- High contrast images work best with Tesseract OCR engine
+- The path used by Tesseract in `secure_scan.py` has been fixed for Windows; change it according to your system (Mac/Linux). All you need is `tesseract`.
 
 ---
 
 ## 🔮 Future Updates
 
-- 🪪 **Auto-detection for more document types** — Driving Licence, Passport, Voter ID (EPIC), and bank account numbers using extended regex patterns
-- 📄 **PDF support** — automatically redact multi-page scanned PDFs and export as a redacted PDF
-- 🎨 **Redaction style selector** — choose between pixelated blur, solid black bar, or mosaic style
-- 📋 **Audit log** — a detailed report of every region redacted, including type, coordinates, and confidence score
-- 🖱️ **Draw-to-redact** — click and drag directly on the image instead of using sliders, once library compatibility is resolved
-- 📦 **Batch processing** — upload multiple images at once and download all redacted versions as a ZIP
-- 🌐 **Multi-language OCR** — support for regional Indian languages on ID cards
+- 🪪 **Advanced detection of additional document types** — Driver's License, Passport, Voter ID (EPIC), and bank account number via advanced regex pattern matching
+- 📄 **Support for PDF files** — auto-redaction and export of multi-page scanned PDF into a redacted PDF file
+- 🎨 **Choice of redaction style** — Pixelation, black box, and mosaic styles available
+- 📋 **Log of every redacted area** — a report documenting each redacted area along with its type, location, and confidence percentage
+- 🖱️ **Click & Drag Redaction** — Click on the document to mark areas to be redacted without sliders, as soon as the problem with the library gets fixed
+- 📦 **Bulk Upload & Download** — Upload multiple files together and download the redacted images in a single ZIP
+- 🌐 **Multilingual OCR** — OCR in regional Indian languages for ID cards
 
 ---
 
 ## 👨‍💻 Author
 
 **Sakshang Singh**  
-Semester Project — Privacy & Data Protection Tool
+*Privacy & Data Protection Tool*
 
 ---
 
 ## 📄 License
 
 This project is for educational purposes only.  
-Do not use it to process documents you are not authorized to handle.
+You must not use it for processing unauthorized files.
