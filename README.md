@@ -1,6 +1,6 @@
 # 🛡️ SecureScan
 
-**SecureScan** is a privacy protection tool that automatically detects and redacts sensitive information — like Aadhaar numbers and PAN card numbers — from uploaded ID card images. It also includes a manual redaction mode for any other sensitive area on any document.
+**SecureScan** is a privacy protection tool that automatically detects and redacts sensitive information like Aadhaar numbers and PAN card numbers from uploaded ID card images. It also includes a manual redaction mode for any other sensitive area on any document.
 
 All processing happens **locally on your machine**. No data is uploaded to any server.
 
