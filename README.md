@@ -69,7 +69,7 @@ Results from all three passes are merged and deduplicated before redaction.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/SecureScan.git
+git clone https://github.com/sakshang/SecureScan.git
 cd SecureScan
 ```
 
